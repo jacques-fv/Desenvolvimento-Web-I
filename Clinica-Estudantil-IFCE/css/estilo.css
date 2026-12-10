@@ -1,32 +1,34 @@
             ul{
-                list-style-type: none;
-                margin: 0;
-                padding: 0;
-                width: 180px;
-                background-color: #f2f2f2;
-                position: fixed;
-                height: 100%;
-                left:0;
-                top:0;
+                list-style-type: none;/*remove as bolinhas dos itens*/
+                margin: 0;/*remove o espaço externo da lista*/
+                padding: 0;/*remove espcamento interno da list*/
+                width: 180px;/*largura da barra lateral*/
+                background-color: #f2f2f2;/*cor cinza claro no fundo do menu*/
+                position: fixed;/*menu fixo na tela mesmo qnd há a rolagem*/
+                height: 100%;/*ocupa tda a altura da janela*/
+                left:0;/*menu fica posiciano na extremidade esquerda*/
+                top:0;/*menu posicionado no topo*/
                 
             }
             li a{
-                display: block;
-                padding:14px;
-                text-decoration:none;
+                display: block;/*transforma cada link em um bloco,ocupando a largura dispon*/
+                padding:14px;/*espaco interno*/
+                text-decoration:none;/*remove o sublinhado dos itens*/
                 color:black;
             }
             li a:hover{
-                background-color:#dddddd;
+                background-color:#dddddd;/*altera a cor de fundo do link para cinza*/
             }
             body{
-                margin-left:200px;
+                margin-left:200px;/*desloca o conteudo para a direita para nao tocar no menu*/
+                background-color: #f3f8f4;
+                font-family: Arial, sans-serif;
             }
             .atalhos{
-                display:flex;
-                justify-content: flex-start;
-                gap:90px;
-                text-align:center;
+                display:flex;/*coloca os links lado a lado*/
+                justify-content: flex-start;/*posiciona o conjunto a esquerda*/
+                gap:90px;/*afasta os links uns dos outros*/
+                text-align:center;/*centraliza o conteudo de cada link*/
             }
 
             .seguranca {
@@ -37,8 +39,8 @@
                 border: 1px solid #b8d8c4;
                 border-radius: 10px;
                 width: 600px;
-                margin-left: auto;
-                margin-right: auto
+                margin-left: 0px;
+                margin-right: auto;
             }
             h1, h2, h4 {
                 color: #195d40;
@@ -47,99 +49,90 @@
             p {
                 color: #365b46;
             }
-
-            body {
-                background-color: #f3f8f4;
-                font-family: Arial, sans-serif;
-            }
             .opcoes-pacientes {
-                display: flex;
-                justify-content: flex-start;
-                padding-left:200px;
-                gap: 80px;
-                text-align: center;
-                margin-top: 20px;
+                display: flex;/*organiza os links lado a lado*/
+                justify-content: flex-start;/*posiciona os elementos no inicio do eixo horizontal*/
+                padding-left:200px;/*cria um espacamento interno de 200px á esquerda da div*/
+                gap: 80px;/*cria uma distancia de 80px entre as duas caixas*/
+                text-align: center;/*Centraliza os textos e as imagens dentro da caixa*/
+                margin-top: 20px;/*cria uma margem externa de 20px acima da div*/
             }
 
             .opcoes-pacientes a {
-                width: 230px;
+                width: 230px;/*largura do conteúdo da caixa*/
+                background-color: #d9eee2;/*cor ver de fundo para a caixa*/
+                border: 1px solid #b8d8c4;/*borda solida de espessura 1px*/
+                border-radius: 10px;/*arrendodamento dos 4 cantos da caixa*/
+                padding: 20px;/*cria um espacamento interno de 20px nos 4 lados da caixa*/
             }
-            .opcoes-pacientes a {
-                background-color: #d9eee2;
-                border: 1px solid #b8d8c4;
-                border-radius: 10px;
-                padding: 20px;
-            }
+            
             .formulario {
                 width: 90%;
-                margin: 20px auto;
+                margin: 20px 0;/*margem superior do formulario 20 e laterais 0*/
             }
             .dados-pessoais {
-                display: grid;
-                grid-template-columns: 400px 400px;
-                gap: 30px;
+                display: grid;/*uso grid para organizar as divs menores em linhas e colunas*/
+                grid-template-columns: 400px 400px;/*cria duas colunas, cada uma com 400px*/
+                gap: 30px;/*espacamento de 30px entre linhas e colunas*/
             }
             .dados-pessoais > div {
-                display: flex;
-                align-items: center;
-                gap: 10px;
-                flex-wrap:nowrap;
+                display: flex;/*coloca label e input lado a lado em cada div menor*/
+                align-items: center;/*alinha verticalemente label e input*/
+                gap: 10px;/*espaco de 10px entre o label e input*/
+                flex-wrap:nowrap;/*impede que os elementos flexiveis passem para outra linha*/
                 min-width:0;
             }
 
             .dados-pessoais label {
-                width: 150px;
-                flex-shrink:0;
-                display:block
+                width: 150px;/*largura de 150 para os labels*/
+                flex-shrink:0;/*impede que se reduza a largura do label*/
+                display:block;/*define label como elemento de bloco*/
             }
             .dados-pessoais input {
+                width: 150px;/*largura dos campos de entrada*/
+                box-sizing: border-box;/*faz com que bordar e os espacamentos internos sejam incluidos na largura de 150px*/
+            }
+            .dados-endereco {
+                display: grid;
+                grid-template-columns: 400px 400px;
+                gap: 30px;
+            }
+
+            .dados-endereco > div {
+                display: flex;
+                align-items: center;
+                 gap: 10px;
+            }
+
+            .dados-endereco label {
+                width: 150px;
+                flex-shrink: 0;
+            }
+
+            .dados-endereco input {
                 width: 150px;
                 box-sizing: border-box;
             }
+            .dados-outros {
+                display: grid;
+                grid-template-columns: 400px 400px;
+                gap: 30px;
+            }
 
+            .dados-outros > div {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
 
+            .dados-outros label {
+                width: 150px;
+                flex-shrink: 0;
+            }
 
-            .dados-endereco {
-    display: grid;
-    grid-template-columns: 400px 400px;
-    gap: 30px;
-}
-
-.dados-endereco > div {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.dados-endereco label {
-    width: 150px;
-    flex-shrink: 0;
-}
-
-.dados-endereco input {
-    width: 150px;
-    box-sizing: border-box;
-}
-.dados-outros {
-    display: grid;
-    grid-template-columns: 400px 400px;
-    gap: 30px;
-}
-
-.dados-outros > div {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.dados-outros label {
-    width: 150px;
-    flex-shrink: 0;
-}
-
-.dados-outros input {
-    width: 150px;
-    box-sizing: border-box;
-}
+            .dados-outros input {
+                width: 150px;
+                box-sizing: border-box;
+            }
 
 
