@@ -1,0 +1,150 @@
+<html>
+
+
+    <head>
+
+        <meta charset="UTF-8">
+
+        <title>Atendimento_inicio</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+        crossorigin="anonymous">
+        <link rel="stylesheet" href="../css/estilo.css">
+        
+
+    </head>
+
+    <body>
+
+
+        <ul>
+
+            <li>
+                <a href="menu.html">
+                    <img src="../imagem/home.png" width="15"/>
+                    Menu inicial
+                </a>
+            </li>
+
+            <li>
+                <a href="cadastro_consulta.html">
+                    <img src="../imagem/user.png" width="15"/>
+                    Pacientes
+                </a>
+            </li>
+
+            <li>
+                <a href="agendamentos.html">
+                    <img src="../imagem/calendar.png" width="15"/>
+                    Agendamentos
+                </a>
+            </li>
+
+            <li>
+                <a href="atendimento_1.html">
+                    <img src="../imagem/clipboard.png" width="15"/>
+                    Atendimentos
+                </a>
+            </li>
+
+        </ul>
+
+
+        <h1>Clínica Estudantil IFCE</h1>
+
+        <h3>Olá, João Silva!</h3>
+
+        <p>Administrador</p>
+
+
+        <a href="menu.html">
+            <img src="../imagem/seta.png" width="10"/>
+            Voltar para menu
+        </a>
+
+        <!-- Início do container -->
+
+        <div class="container-fluid">
+
+            <!-- Primeira linha -->
+
+            <div class="row mt-3">
+
+                <!-- Coluna de 12 partes -->
+
+                <div class="col-12">
+
+                    <h2>Atendimentos</h2>
+
+                    <p>Localize um paciente para visualizar
+                       e gerenciar os atendimentos.</p>
+
+                </div>
+
+            </div>
+            
+                <!-- Segunda linha: busca do paciente -->
+
+            <div class="row mt-4 border rounded p-3 align-items-end">
+
+                <!-- Primeira coluna: identificação do paciente -->
+
+                <div class="col-md-9">
+
+                    <h4>Buscar paciente</h4>
+
+                    <label for="pacienteInput">
+                        Informe o nome completo ou CPF do paciente
+                    </label>
+
+                    <input type="text"
+                           id="pacienteInput"
+                           class="form-control"
+                           placeholder="Digite o nome completo ou CPF">
+
+                </div>
+
+                <!-- Segunda coluna: botão Buscar -->
+
+                <div class="col-md-3">
+
+                    <a href="atendimentos.html"
+                       class="btn btn-success w-100 mt-2">
+                        Buscar
+                    </a>
+
+                </div>
+
+            </div>
+                <!-- Terceira linha: informacao -->
+
+            <div class="row mt-4">
+
+                <!-- Coluna de 12 partes -->
+
+                <div class="col-12 text-center p-4">
+
+                    <img src="../imagem/search.png"
+                         width="120"
+                         class="img-fluid"/>
+
+                    <h4 class="mt-3">Nenhum paciente selecionado</h4>
+
+                    <p>
+                        Use o campo de busca acima para localizar<br>
+                        um paciente e visualizar seu atendimento.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+crossorigin="anonymous"></script>
+    </body>
+
+</html>

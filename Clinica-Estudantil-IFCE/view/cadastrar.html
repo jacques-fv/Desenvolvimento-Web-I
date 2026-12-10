@@ -3,6 +3,7 @@
         <meta charset="UTF-8">
         <title>cadastrar</title>
         <link rel="stylesheet" href="../css/estilo.css">
+        
     </head>
     <body>
         <h1>Clínica Estudantil IFCE</h1>
@@ -12,81 +13,210 @@
         <h2>Pacientes</h2>
         <p>Cadastre novos pacientes</p>
         <br>
-        <form class="formulario">
-        <img src="../imagem/add.png"width="40"/><span>Cadastro de novo paciente</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span><button type="reset"><img src="../imagem/cross.png"width="50"/>&nbsp;&nbsp;&nbsp;Limpar campo</button></span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span><button type="submit"><img src="../imagem/save.png"width="40"/>&nbsp;&nbsp;&nbsp;Salvar</button></span>
-        <h5 style ="font-size:20px;">Dados pessoais</h5>
-        <div class="dados-pessoais">
-        <div>
-        <label>Nome completo</label>
-        <input type="text" name="nome"/>
-        </div>
-        <div>
-        <label>RG</label>
-        <input type="text" name="rg"/>
-        </div>
-        <div>
-        <label>CPF</label>
-        <input type="text" name="cpf"/>
-        </div>
-        <div>
-        <label>Nome da mãe</label>
-        <input type="text" name="mae"/>
-        </div>
-        <div>
-        <label>Nome do pai</label>
-        <input type="text" name="pai"/>
-        </div>
-        <div>
-        <label>Data de Nascimento</label>
-        <input type="text" name="data"/>
-        </div>
-        <div>
-        <label>Estado Civil</lable>
-        <input type="text" name="civil"/>
-        </div>
-        <div>
-        <label>Naturalidade</label>
-        <input type="text" name="naturalidade"/>
-        </div>
-        <div>
-        <label>Celular</label>
-        <input type="text" name="celular"/>
-        </div>
-        </div>
+        <form class="formulario"><!--inicio do formulario-->
+            <img src="../imagem/add.png"width="40"/><span>Cadastro de novo paciente</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <span><button type="submit" onclick="salvarDados()"><img src="../imagem/save.png"width="40"/>&nbsp;&nbsp;&nbsp;Salvar</button></span>
+            <script>
+                function salvarDados(){
+                    alert("Informações salvas com sucesso!");
+                }
+            </script>
+            <h5 style ="font-size:20px;">Dados pessoais</h5>
+            <div class="dados-pessoais"><!--Div class principal/maior-->
+                <div>
+                    <label>Nome completo</label>
+                    <input type="text" id="nomeInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none;
+                    padding:8px 12px; border-radius:5px; cursor:pointer;"
+                    onclick="limparNome()">Apagar</button>
+                    <script>
+                        function limparNome(){
+                            var input=document.getElementById("nomeInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>RG</label>
+                    <input type="text" id="rgInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px
+                    ; border-radius:5px; cursor:pointer;"onclick="limparRg()">Apagar</button>
+                    <script>
+                        function limparRg(){
+                            var input=document.getElementById("rgInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>CPF</label>
+                    <input type="text" id="cpfInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none;
+                    padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparCpf()">Apagar</button>
+                    <script>
+                        function limparCpf(){
+                            var input=document.getElementById("cpfInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>Nome da mãe</label>
+                    <input type="text" id="maeInput"/>
+                    <button type="button" style="background-color:#c62828; color:white; 
+                    border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparMae()">Apagar</button>
+                    <script>
+                        function limparMae(){
+                            var input=document.getElementById("maeInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>Nome do pai</label>
+                    <input type="text" id="paiInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px;
+                     border-radius:5px; cursor:pointer;"onclick="limparPai()">Apagar</button>
+                    <script>
+                        function limparPai(){
+                            var input=document.getElementById("paiInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>Data de Nascimento</label>
+                    <input type="text" id="dataInput"/>
+                    <button type="button" style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparData()">Apagar</button>
+                    <script>
+                        function limparData(){
+                            var input=document.getElementById("dataInput");
+                            input.value="";
+                        }
+                    </script>
+
+                </div>
+                <div>
+                    <label>Estado Civil</label>
+                    <input type="text" id="civilInput"/>
+                    <button type="button" style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparCivil()">Apagar</button>
+                    <script>
+                        function limparCivil(){
+                            var input=document.getElementById("civilInput");
+                            input.value="";
+                        }
+                    </script>
+                
+                </div>
+                <div>
+                    <label>Naturalidade</label>
+                    <input type="text" id="naturalidadeInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparNatural()">Apagar</button>
+                    <script>
+                        function limparNatural(){
+                            var input=document.getElementById("naturalidadeInput");
+                            input.value="";
+                        }
+                    </script>
+
+                </div>
+                <div>
+                    <label>Celular</label>
+                    <input type="text" id="celularInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparCelular()">Apagar</button>
+                    <script>
+                        function limparCelular(){
+                            var input=document.getElementById("celularInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                </div>
         <h5 style ="font-size:20px;">Endereço</h5>
-        <div class="dados-endereco">
-        <div>
-        <label>Endereço</label>
-        <input type="text" name="endereco"/>
-        </div>
-        <div>
-        <label>Bairro</label>
-        <input type="text" name="bairro"/>
-        </div>
-        <div>
-        <label>Cidade</label>
-        <input type="text" name="cidade"/>
-        </div>
-        <div>
-        <label>Estado</label>
-        <input type="text" name="estado"/>
-        </div>
-        </div>
-        <h5 style ="font-size:20px;">Outros</h5>
-        <div class="dados-outros">
-        <div>
-        <label>Plano de Saúde</label>
-        <input type="text" name="plano"/>
-        </div>
-        <div>
-        <label>E-mail</label>
-        <input type="text" name="email"/>
-        </div>
-        <div>
-        <label>Telefone</label>
-        <input type="text" name="telefone"/>
-        </div>
-        </div>
+            <div class="dados-endereco"><!--Div class principal/maior-->
+                <div>
+                    <label>Endereço</label>
+                    <input type="text" id="enderecoInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparEndereco()">Apagar</button>
+                    <script>
+                        function limparEndereco(){
+                            var input=document.getElementById("enderecoInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>Bairro</label>
+                    <input type="text" id="bairroInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparBairro()">Apagar</button>
+                    <script>
+                        function limparBairro(){
+                            var input=document.getElementById("bairroInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>Cidade</label>
+                    <input type="text" id="cidadeInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparCidade()">Apagar</button>
+                    <script>
+                        function limparCidade(){
+                            var input=document.getElementById("cidadeInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                <div>
+                    <label>Estado</label>
+                    <input type="text" id="estadoInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparEstado()">Apagar</button>
+                    <script>
+                        function limparEstado(){
+                            var input=document.getElementById("estadoInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+                </div>
+            <h5 style ="font-size:20px;">Outros</h5>
+            <div class="dados-outros"><!--Div class principal/maior-->
+                <div>
+                    <label>Plano de Saúde</label>
+                    <input type="text" id="planoInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparPlano()">Apagar</button>
+                    <script>
+                        function limparPlano(){
+                            var input=document.getElementById("planoInput");
+                            input.value="";
+                        }
+                    </script>
+                    
+                </div>
+                <div>
+                    <label>E-mail</label>
+                    <input type="text" id="emailInput"/>
+                    <button type="button" style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparMail()">Apagar</button>
+                    <script>
+                        function limparMail(){
+                            var input=document.getElementById("emailInput");
+                            input.value="";
+                        }
+                    </script>
+                    
+                </div>
+                <div>
+                    <label>Telefone</label>
+                    <input type="text" id="telefoneInput"/>
+                    <button type="button"style="background-color:#c62828; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"onclick="limparTelefone()">Apagar</button>
+                    <script>
+                        function limparTelefone(){
+                            var input=document.getElementById("telefoneInput");
+                            input.value="";
+                        }
+                    </script>
+                </div>
+            </div>
         </form>
     </body>
 </html>

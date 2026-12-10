@@ -3,8 +3,220 @@
     <head>
         <meta charset="UTF-8">
         <title>Atendimentos</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="../css/estilo.css">
     </head>
+
     <body>
+
+
+        <ul>
+
+            <li>
+                <a href="menu.html">
+                    <img src="../imagem/home.png" width="15"/>
+                    Menu inicial
+                </a>
+            </li>
+
+            <li>
+                <a href="cadastro_consulta.html">
+                    <img src="../imagem/user.png" width="15"/>
+                    Pacientes
+                </a>
+            </li>
+
+            <li>
+                <a href="agendamentos.html">
+                    <img src="../imagem/calendar.png" width="15"/>
+                    Agendamentos
+                </a>
+            </li>
+
+            <li>
+                <a href="atendimento_1.html">
+                    <img src="../imagem/clipboard.png" width="15"/>
+                    Atendimentos
+                </a>
+            </li>
+
+        </ul>
+
+        <h1>Clínica Estudantil IFCE</h1>
+
+        <h3>Olá, João Silva!</h3>
+
+        <p>Administrador</p>
+
+
+        <a href="atendimento_1.html">
+            <img src="../imagem/seta.png" width="10"/>
+            Voltar para atendimento_inicio
+        </a>
+
+
+        <h2 class="mt-3">Atendimento ao Paciente</h2>
+
+        <p>Visualize as informações do atendimento
+           e gerencie esta consulta.</p>
+
+        <div class="container-fluid">
+
+            <div class="row border rounded p-3 mt-3">
+
+                <!-- Primeira coluna -->
+
+                <div class="col-md-4 text-center">
+
+                    <h4>Maria da Silva</h4>
+
+                    <p>CPF: 123.456.789-00</p>
+
+                    <p>Telefone: (85) 99999-9999</p>
+
+                </div>
+
+                <!-- Segunda coluna -->
+
+                <div class="col-md-4 text-center">
+
+                    <strong>Data</strong>
+                    <p>28/08/2026</p>
+
+                    <strong>Horário</strong>
+                    <p>09:00</p>
+
+                    <strong>Serviço</strong>
+                    <p>Odontologia</p>
+
+                </div>
+
+                <!-- Terceira coluna -->
+
+                <div class="col-md-4 text-center">
+
+                    <strong>Status</strong>
+                    <p class="text-success">Agendado</p>
+
+                    <strong>Profissional responsável</strong>
+                    <p>Dr. Lucas Mendes</p>
+
+                </div>
+
+            </div>
+                  <!-- Segunda linha: opções de atendimento -->
+
+            <div class="row mt-4">
+
+                <div class="col-md-4">
+
+                    <a href="registrar_atendimento.html"
+                       class="btn btn-outline-success w-100">
+                        Registrar atendimento
+                    </a>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <a href="agendamentos.html"
+                       class="btn btn-outline-success w-100">
+                        Remarcar
+                    </a>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <button type="button"
+                            class="btn btn-outline-danger w-100"
+                            onclick="cancelarAtendimento()">
+                        Cancelar atendimento
+                    </button>
+
+                </div>
+
+            </div>      
+                <!-- Terceira linha: histórico de atendimento -->
+
+            <div class="row mt-4">
+
+                <div class="col-md-12">
+
+                    <h4>Histórico de atendimento</h4>
+
+                    <div class="table-responsive">
+
+                        <table class="table table-bordered table-striped text-center">
+
+                            <thead class="table-success">
+
+                                <tr>
+                                    <th>Data</th>
+                                    <th>Serviço</th>
+                                    <th>Status</th>
+                                    <th>Profissional</th>
+                                    <th>Observações</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>15/08/2026</td>
+                                    <td>Profilaxia</td>
+                                    <td class="text-success">Concluído</td>
+                                    <td>Dr. Lucas Mendes</td>
+                                    <td>Limpeza dental</td>
+                                </tr>
+
+                                <tr>
+                                    <td>10/07/2026</td>
+                                    <td>Avaliação</td>
+                                    <td class="text-warning">Remarcado</td>
+                                    <td>Dra. Amanda Santos</td>
+                                    <td>Avaliação inicial</td>
+                                </tr>
+
+                                <tr>
+                                    <td>28/06/2026</td>
+                                    <td>Consulta</td>
+                                    <td class="text-danger">Cancelado</td>
+                                    <td>Dr. Lucas Santos</td>
+                                    <td>Cancelado pelo paciente</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>       
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     
+    
+                <script>
+
+            function cancelarAtendimento() {
+
+                if (confirm("Deseja cancelar o atendimento do paciente?")) {
+
+                    alert("Atendimento cancelado!");
+
+                }
+
+            }
+
+        </script>
     </body>
+    
+ 
 </html>

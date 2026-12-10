@@ -3,63 +3,105 @@
         <meta charset="UTF-8">
         <title>Consulta</title>
         <link rel="stylesheet" href="../css/estilo.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+        crossorigin="anonymous">
     </head>
     <body>
-        <h1>Clínica Estudantil IFCE</h1>
-        <h3>Olá,João Silva!</h3>
-        <p>Administrador</p>
-        <br>
-        <h2>Pacientes</h2>
-        <p>Consulte os pacientes cadastrados no sistema</p>
-        <a href="menu.html"><img src="../imagem/seta.png" width="10"/>&nbsp;&nbsp;&nbsp;
-            <span>Voltar para Menu</span></a><br><br>
-        <img src="../imagem/user-avatar.png" width="45"/><span style="font-size:20px;font-weight:bold;">Consultar Paciente</span>
-        <br>
-        <br>
-        <label>Buscar por nome ou cpf</label>
-        <p><input type="text" placeholder="Digite o nome ou o cpf do paceinte" style="width:300px;height:30px;margin-right:15px;"/>
-            <a href="informacoes.html"><button type="button"style="height:35px;pading:0 20px;background-color:#2e7d32;
-            color:white;border:none;border-radius:5px;cursor:pointer;">BUSCAR</button></a></p>
-        <br>
-        <br>
-        <h3 style="font-size:24px;">Pacientes Cadastrados</h3>
-        <p style="font-size:18px;">Selecione um paciente para visualizar seus dados</p>
-        <br>
-        <table width="85%" border="1" cellpadding=10 style="text-align:center;margin:20px auto;">
-            <tr style="background-color: #d9e8df;">
-                <th>Nome do paciente</th>
-                <th>CPF</th>
-                <th>Data de Nascimento</th>
-                <th>Ação</th>
-            </tr>
-            <tr>
-                <td><a href="informacoes.html">Maria da Silva</a></td>
-                <td>123.456.789-00</td>
-                <td>12/09/1959</td>
-                <td><a href="cadastrar.html"><button type="button"style="background-color:#2e7d32; color:white; border:none; padding:8px 15px; border-radius:5px; cursor:pointer;">Editar</button></a>
-                    <button type="reset"style="background-color:#c62828; color:white; border:none; padding:8px 15px; border-radius:5px; cursor:pointer;">Excluir</button></td>
-            </tr>
-            <tr>
-                <td><a href="informacoes.html">João Pedro souza</a></td>
-                <td>007.456.789-00</td>
-                <td>12/09/1950</td>
-                <td><a href="cadastrar.html"><button type="button"style="background-color:#2e7d32; color:white; border:none; padding:8px 15px; border-radius:5px; cursor:pointer;">Editar</button></a>
-                    <button type="reset"style="background-color:#c62828; color:white; border:none; padding:8px 15px; border-radius:5px; cursor:pointer;">Excluir</button></td>
-            </tr>
-            <tr>
-                <td><a href="informacoes.html">Renato Pontes</a></td>
-                <td>021.456.789-00</td>
-                <td>10/09/1970</td>
-                <td><a href="cadastrar.html"><button type="button"style="background-color:#2e7d32; color:white; border:none; padding:8px 15px; border-radius:5px; cursor:pointer;">Editar</button></a>
-                    <button type="reset"style="background-color:#c62828; color:white; border:none; padding:8px 15px; border-radius:5px; cursor:pointer;">Excluir</button></td>
+        <div class="container"><!--inicio do container-->
+            <div class="row"><!--inicio da primeira row com 1 coluna(do cabeçalho até o link voltar para menu)-->
+                <div class="col-sm-12">
+                    <h1>Clínica Estudantil IFCE</h1>
+                    <h3>Olá,João Silva!</h3>
+                    <p>Administrador</p>
+                    <br>
+                    <h2>Pacientes</h2>
+                    <p>Consulte os pacientes cadastrados no sistema</p>
+                    <a href="menu.html"><img src="../imagem/seta.png" width="10"/>&nbsp;&nbsp;&nbsp;
+                    <span>Voltar para Menu</span></a><br><br>
+                </div><!--fim da coluna de 12 partes do primeiro row-->
+            </div><!--fim do primeiro row(linha)-->
+            <div class="row"><!--inicio da segunda row(linha)/Começa no icone consulta vai botao buscar-->
+                <div class="col-sm-4"><!--inicio da primeira coluna de 4 partes-->
+                    <img src="../imagem/user-avatar.png" width="45"/>
+                    <span style="font-size:20px;font-weight:bold;">Consultar Paciente</span>
+                    <br>
+                    <br>
+                    <label>Buscar por nome ou cpf</label>
+                    <p><input type="text" placeholder="Digite o nome ou o cpf do paceinte" 
+                    style="width:300px;height:30px;margin-right:15px;"/></p>
+                </div><!--fim da coluna de 4 partes-->
+                <div class="col-sm-2"><!--inicio da segunda coluna de 2 partes-->
+                    <a href="informacoes.html"><button type="button" class="btn btn-success">BUSCAR</button></a>
+                </div><!--fim da coluna de 2 partes-->
+            </div><!--fim da segunda row(linha)-->
+            <div class="row"><!--inicio da terceira row(linha)/inicia no título da tabela e termina nela-->
+                <div class="col-sm-12"><!--inicio da ultima coluna de 12 partes/começa no cabecalho e o fim na tabela-->
+                    <h3 style="font-size:24px;">Pacientes Cadastrados</h3>
+                    <p style="font-size:18px;">Selecione um paciente para visualizar seus dados</p>
+                    <br>
+                    <table width="85%" border="1" cellpadding=10 style="text-align:center;margin:20px auto;">
+                        <tr style="background-color: #d9e8df;">
+                            <th>Nome do paciente</th>
+                            <th>CPF</th>
+                            <th>Data de Nascimento</th>
+                            <th>Ação</th>
+                        </tr>
+                        <tr>
+                            <td><a href="informacoes.html">Maria da Silva</a></td>
+                            <td>123.456.789-00</td>
+                            <td>12/09/1959</td>
+                            <td><a href="cadastrar.html"><button type="button" class="btn btn-success">Editar</button></a>
+                                <button type="button" onclick="excluirPaciente()"class="btn btn-danger">Excluir</button></td>
+                                    <script>
+                                        function excluirPaciente(){
+                                            if(confirm("Deseja excluir o paceinte?")){
+                                                        alert("Paciente Excluido!");
+                                            }                                 
+                                        }
+                                    </script>
+                        </tr>
+                        <tr>
+                            <td><a href="informacoes.html">João Pedro souza</a></td>
+                            <td>007.456.789-00</td>
+                            <td>12/09/1950</td>
+                            <td><a href="cadastrar.html"><button type="button" class="btn btn-success">Editar</button></a>
+                                <button type="button" onclick="excluirPaciente()"class="btn btn-danger">Excluir</button></td>
+                                    <script>
+                                        function excluirPaciente(){
+                                            if(confirm("Deseja excluir o paceinte?")){
+                                                        alert("Paciente Excluido!");
+                                            }
+            
+                                        }
+                                    </script>
+                        </tr>
+                        <tr>
+                            <td><a href="informacoes.html">Renato Pontes</a></td>
+                            <td>021.456.789-00</td>
+                            <td>10/09/1970</td>
+                            <td><a href="cadastrar.html"><button type="button" class="btn btn-success">Editar</button></a>
+                                <button type="button" onclick="excluirPaciente()"class="btn btn-danger">Excluir</button></td>
+                                    <script>
+                                        function excluirPaciente(){
+                                            if(confirm("Deseja excluir o paceinte?")){
+                                                        alert("Paciente Excluido!");
+                                            }
+                                
+                                        }
+                                    </script>
 
-            </tr>
+                        </tr>
 
-        </table>
-        
+                    </table>
+                </div><!--fim da coluna de 12 partes-->
+            </div><!--fim da terceira row-->
+        </div><!--fim do container-->
 
 
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+crossorigin="anonymous"></script>
     
     </body>
 </html>

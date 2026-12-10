@@ -3,80 +3,69 @@
         <meta charset="UTF-8">
         <title>login</title>
 
-<style>
-    body {
-        background-color: #f3f8f4;
-        font-family: Arial, sans-serif;
-        color: #365b46;
-    }
+        <style>
+            body {
+                background-color: #f3f8f4;
+                font-family: Arial, sans-serif;
+                display: flex;/*ativa o flexbox, torna o container flexível,centraliza a caixa branca*/
+                justify-content: center;/*centraliza a caixa branca na horizontal*/
+                align-items: center;/*centraliza a caixa branca do loggin vertical*/
+                min-height: 100vh;/*altura minima de td tela*/
+                margin: 0;/*remove a margem externa*/
+            }
+            .login {
+                text-align: center;/*centraliza o conteudo em linha na div*/
+                background-color: white;/*cor de fundo da caixa*/
+                padding: 30px;/*espacamento interno do text a borda*/
+                border-radius: 12px;/*arredondamento dos cantos*/
+                box-shadow: 0 4px 15px #cccccc;/*recursos de sombra*/
+            }
 
-    h1 {
-        color: #195d40;
-        font-size: 28px;
-    }
+            h1 {
+                color: #195d40;
+                font-size: 28px;
+            }
 
-    h2 {
-        color: #26754d;
-        font-size: 22px;
-    }
+            h2 {
+                color: #26754d;
+                font-size: 22px;
+            }
 
-    p {
-        color: #486455;
-    }
+            p {
+                color: #486455;
+            }
 
-    label {
-        color: #195d40;
-    }
+            label {
+                color: #195d40;
+            }
 
-    input {
-        border: 1px solid #82b99a;
-        padding: 8px;
-        border-radius: 5px;
-    }
+            input {
+                border: 1px;/*espessura*/
+                border-style:solid;/*estilo da borda,solida,tracejada*/
+                border-color:#82b99a;/*cor da borda*/
+                padding: 8px;/*espacamento interno dentro da caixa;dist da text a borda*/
+                border-radius: 5px;/*arredontamento dos cantos*/
+            }
 
-    img {
-        width: 120px;
-        height: auto;
-    }
+            .imagem-login {
+                width: 120px;/*largura*/
+                height: auto;/*altur proporcional a largura*/
+            }
+            
+            .botao {
+                background-color: #26754d;/*cor de fundo*/
+                color: white;/*cor do texto*/
+                padding: 10px 25px;/*Ëspaco entre o texto e o retangulo*/
+                border-radius: 5px;/*arredondamento dos cantos*/
+                text-decoration: none;/*remove o sublinhado*/
+                display: inline-block;/*bloco em linha*/
+            }
 
-    a {
-        color: #26754d;
-    }
-    .imagem-login {
-    width: 120px;
-    height: auto;
-}
-.botao {
-    background-color: #26754d;
-    color: white;
-    padding: 10px 25px;
-    border-radius: 5px;
-    text-decoration: none;
-    display: inline-block;
-}
+            .botao:hover {
+                background-color: #154d32;/*cor ao passar o mouse*/
+            }
 
-.botao:hover {
-    background-color: #154d32;
-}
-body {
-    background-color: #f3f8f4;
-    font-family: Arial, sans-serif;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    margin: 0;
-}
-
-.login {
-    text-align: center;
-    background-color: white;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #cccccc;
-}
-</style>
+        </style>
 
     </head>
     <body>
@@ -94,6 +83,7 @@ body {
         <p>ou</p>
         <p>Primeiro acesso?</p>
         <p>Solicite seu cadastro junto ao administrador do sistema</p>
+ 
     </div>
     </body>
 
